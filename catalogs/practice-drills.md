@@ -213,7 +213,8 @@ catalog, like the harmony drills, and recognised by ear in the head on every ins
     key of its mode picked each time among all 12. Longer ones are never asked by ear: they are
     too long to hold before answering.
   - `heard_chord_quality`: the qualities major, minor, dominant7, minor7, major7, diminished and
-    augmented, 7 items (minor7 and major7 since MOT-201), each asked on a root picked each time among all 12, in no key. It rolls up to
+    augmented, 7 items (minor7 and major7 since MOT-201), each asked on a root picked each time
+    among all 12, in no key. It rolls up to
     `hear-chord-quality` only, beside that node's heard chords.
   - They roll up to the nodes of the families table, and a heard progression also to its
     progression's nodes. Like the harmony drills, they count toward their nodes from the day
@@ -246,10 +247,13 @@ catalog, like the harmony drills, and recognised by ear in the head on every ins
     progressions are asked next to each other in a session. Each option is named by every bar's
     numeral in order (IV–V–I–I), never by the catalog name, so the numerals shown always match
     the chords heard (MOT-197).
-  - `chord_quality_by_ear`: major, minor and dominant7 until the student is fluent on the item;
-    then minor7, major7, diminished and augmented too. Always in that order: where one sits says
-    nothing. Minor7, major7, diminished and augmented are not asked until the student is fluent
-    on major, minor and dominant7, and are always offered among all seven (MOT-201).
+  - `chord_quality_by_ear`: major, minor and dominant7 until the student is fluent on all three
+    (the app shows a locked fourth row, "More kinds unlock later"). Minor7, major7, diminished and
+    augmented are not asked before then. From then on every question offers four qualities: the
+    item's own, its closest look-alike (minor ↔ minor7, major ↔ major7, dominant7 ↔ minor7,
+    minor7 ↔ dominant7, major7 ↔ major, diminished ↔ minor, augmented ↔ major) and two others
+    picked at random. Always in the order major, minor, dominant7, minor7, major7, diminished,
+    augmented: where one sits says nothing (MOT-201).
 - **`see_then_name`** names the key and draws the chord, a box on guitar and a symbol on bass,
   by the session's reading (the harmony drills' rule). It plays nothing. It is the ear drill's
   second way, so a lucky guess by ear meets the chord's numeral by sight; the item also comes

@@ -1253,10 +1253,10 @@ GeneratedChoiceQuestion:
         those are too few, progressions the server makes up by changing one of its bars. A
         made-up one is offered as the progression it would be if an admin created it: its key,
         its name (its numerals joined by –) and its chart. A heard chord quality offers major,
-        minor and dominant7 until the student is fluent on the item, then minor7, major7,
-        diminished and augmented too, in that order rather than shuffled. Minor7, major7,
-        diminished and augmented are asked only once the student is fluent on major, minor and
-        dominant7, and always among all seven.
+        minor and dominant7 until the student is fluent on all three; minor7, major7,
+        diminished and augmented are not asked before then. From then on it offers four: the
+        item's own, its closest look-alike and two others at random, in the order major, minor,
+        dominant7, minor7, major7, diminished, augmented rather than shuffled.
     voicings:
       type: array
       items:
