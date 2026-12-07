@@ -206,3 +206,34 @@ as shipped.
 ---
 
 *This ADR was proposed and accepted on 2026-11-12. To revise, create a new ADR with Status: Supersedes ADR-074.*
+
+## Amendment (2026-11-24) — minor 7 and major 7 join the chord-quality ear drill (MOT-201)
+
+**Status:** Accepted
+
+The PO (Gilson Yamada) found that the heard chord quality of §8 never asks a minor 7 or a major 7.
+Students meet both in almost every song chart, so the drill left them untrained on two of the most
+common chord sounds. Also, once a minor 7 can be asked, the dominant 7's option "With a seventh
+(7)" would fit it too.
+
+- **§8 Seven qualities.** Minor 7 and major 7 join the drill as two more items, held back like
+  diminished and augmented: none of the four is asked until the student is fluent on major, minor
+  and dominant 7.
+- **Never more than four options** (revised by the PO on 2026-11-25 and 2026-12-07). Until the
+  student is fluent on major, minor and dominant 7, every question offers those three. From then
+  on every question offers four: the item's own quality, its closest look-alike (minor ↔ minor 7,
+  major ↔ major 7, dominant 7 ↔ minor 7, minor 7 ↔ dominant 7, major 7 ↔ major, diminished ↔
+  minor, augmented ↔ major) and two others at random. The order is always major, minor,
+  dominant 7, minor 7, major 7, diminished, augmented, so where an option sits says nothing.
+- **A locked fourth row shows that more kinds exist.** While only three are offered, the app
+  shows a fourth row in the option style, locked and with no key: "More kinds unlock later"
+  ("Mais tipos depois"). It names none of the new kinds.
+- **The dominant 7's option reads "Dominant seventh (7)"**, so no option fits two chords. Minor 7
+  reads "Minor seventh (m7)" and major 7 "Major seventh (maj7)". In Portuguese: Maior, Menor,
+  Dominante 7, Menor 7, Maior 7, Diminuto, Aumentado.
+- *Rejected:* minor 7 alone. Major 7 has the same case and is told apart from dominant 7 only by
+  hearing both. *Rejected:* a separate drill for seventh chords. That is a second item kind for
+  the same skill node, and a student fluent on the triads would never hear a minor 7 offered next
+  to a minor triad. *Rejected:* offering all seven qualities. Seven options are too many to scan
+  after one hearing and don't fit a phone screen. *Rejected:* a locked option for each new kind.
+  It takes four rows to say what one row says.
